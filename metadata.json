@@ -1,0 +1,5 @@
+{
+  "name": "Node.js Bilingual Quiz",
+  "description": "A dynamic quiz application that uses the Gemini API to generate Node.js questions in both English and Arabic. Test your knowledge with an interactive and visually appealing interface.",
+  "requestFramePermissions": []
+}
